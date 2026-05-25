@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/rootLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- COUNTER -->
+        <TextView
+            android:id="@+id/tvCounter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="50sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnAddNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Number"/>
+
+        <Button
+            android:id="@+id/btnSubtractNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subtract Number"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnResetNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset Number"
+            android:layout_marginTop="10dp"/>
+
+        <!-- EVENT -->
+        <Button
+            android:id="@+id/btnDisplayMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Display Message"
+            android:layout_marginTop="20dp"/>
+
+        <!-- PINDAH HALAMAN -->
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Go to Second Activity"
+            android:layout_marginTop="20dp"/>
+
+        <!-- INPUT NAMA -->
+        <EditText
+            android:id="@+id/etNama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan Nama"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/btnKirimNama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kirim Nama"
+            android:layout_marginTop="10dp"/>
+
+        <!-- BMI -->
+        <EditText
+            android:id="@+id/inputWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Weight (kg)"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/inputHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Height (cm)"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnBMI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate BMI"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+</ScrollView>
